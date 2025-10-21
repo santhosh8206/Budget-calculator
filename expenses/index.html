@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <title>Document</title>
+    <style>
+        .box{
+            width: 400px;
+            height: 300px;
+            background-color: cadetblue;
+            border-radius: 20px;
+        }
+        .form-label{
+            font-size:x-large;
+            margin-left:30px ;
+        }
+        .form-control{
+            position: relative;
+            width: 350px;
+            left: 25px;
+        }
+        .btn{
+            position: relative;
+            left: 270px;
+        }
+    </style>
+</head>
+<body>
+    <div class="containar d-flex justify-content-center text-white mt-5">
+        <div class="row">
+            <div class="col-lg-6 mb-3">
+                <div class="box">
+                <div class="mb-3">
+                    <label class="form-label">Budget</label>
+                    <input id="budgetamount" type="number" min="0" class="form-control " placeholder="Enter the Budget" aria-describedby="emailHelp">
+                </div>
+                <button id="budget" class="btn btn-primary" type="submit" >set Budget</button>
+            </div>
+            </div>
+            <div class="col-lg-6">
+                    <div class="box">
+                    <div class="mb-3">
+                        <label  class="form-label">Expenses</label>
+                        <input id="product" type="text" class="product form-control"  placeholder="Enter the product name" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-3">
+                        <input id="price" type="number" min="0" class="price form-control"  placeholder="Enter the product price" aria-describedby="emailHelp">
+                    </div>
+                    <button id="amount" class=" btn2 btn btn-primary">Set amount</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container rounded-3  border text-center bg-light  mt-3">
+                <div class="row"><div class="col-lg-4">
+                    <h4>Total</h4>
+                    <span id="total">0</span>
+                </div>
+                <div class="col-lg-4">
+                    <h4>Expenses</h4>
+                    <span id="Expenses">0</span>
+                </div>
+                <div class="col-lg-4">
+                    <h4>Balance</h4>
+                    <span id="balance">0</span>
+                </div></div>
+            </div>
+    </div>
+    <div class="container rounded-3 bg-light border  mt-3">    
+        <table class="table">
+        <thead>
+            <tr>
+            <th scope="col">S.No</th>
+            <th scope="col">product</th>
+            <th scope="col">price</th>
+            <th scope="col" class="text-center">Edit/Remove</th>
+            </tr>
+        </thead>
+        <tbody id="pro">
+
+        </tbody>
+        </table>          
+    </div>
+    <script src="./expenses.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
